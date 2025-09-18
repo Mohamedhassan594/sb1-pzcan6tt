@@ -1,0 +1,22 @@
+{
+  "name": "my-ai-minds-real-estate",
+  "version": "1.0.0",
+  "description": "My AI Minds - Premier Real Estate Agency Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "start": "python3 -m http.server 3000",
+    "build": "echo 'Build complete - static files ready for deployment'",
+    "preview": "python3 -m http.server 4173"
+  },
+  "keywords": [
+    "real-estate",
+    "ai",
+    "property",
+    "website"
+  ],
+  "author": "My AI Minds",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
